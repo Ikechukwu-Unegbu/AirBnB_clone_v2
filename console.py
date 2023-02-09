@@ -12,6 +12,8 @@ from models.amenity import Amenity
 from models.review import Review
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
     """ Contains the functionality for the HBNB console"""
 
